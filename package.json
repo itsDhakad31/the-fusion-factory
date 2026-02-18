@@ -1,0 +1,12 @@
+{
+  "name": "the-fusion-factory",
+  "version": "1.0.0",
+  "description": "Modern event-management website",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
